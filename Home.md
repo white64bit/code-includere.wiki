@@ -11,7 +11,7 @@ Public Class Form1
     'variabili connessione FTP
     Dim host As String = "ftp://ftp.hacking58.altervista.org/rat1/" 'cartella di installazione web
     Dim user As String = "hacking58"
-    Dim pass As String = "ciapacavi2015"
+    Dim pass As String = "************************************"
 
     'variabili connessione HTTP
     Dim hoster As String = "http://127.0.0.1/rat/new/" 'cartella di installazione web
